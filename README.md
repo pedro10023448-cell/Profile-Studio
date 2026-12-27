@@ -1,0 +1,2 @@
+# Profile-Studio
+HueCord Plugin
