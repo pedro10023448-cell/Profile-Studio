@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "name": "Profile Studio",
+  "description": "Personalização visual de perfil para HueCord.",
+  "plugins": {
+    "local.profile-studio": {
+      "name": "Profile Studio",
+      "description": "Personaliza o seu perfil e compartilha o visual com quem tem o plugin.",
+      "author": "Local",
+      "icon": "NitroWheelIcon",
+      "channels": {
+        "latest": "1.6.0"
+      },
+      "versions": {
+        "1.6.0": {
+          "url": "https://raw.githubusercontent.com/pedro10023448-cell/Profile-Studio/main/local.profile-studio@1.6.0.zip",
+          "sha256": "5b78cd25f923dea7c93e0e9b9ac2862c97c7ab924e51892557a23835111e51d3",
+          "size": 29857,
+          "dependencies": {
+            "huecord.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}
